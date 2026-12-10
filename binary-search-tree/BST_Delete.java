@@ -1,4 +1,4 @@
-public class yaq4 {
+public class BST_Delete {
     class Node {
       int key;
       Node left, right;
@@ -9,7 +9,7 @@ public class yaq4 {
       }
     }
    
-    yaq4() {
+    BST_Delete() {
       root = null;
     }
     Node root;
@@ -84,7 +84,7 @@ int minValue(Node root) {
 
 // Driver Program to test above functions
 public static void main(String[] args) {
-  yaq4 tree = new yaq4();
+  BST_Delete tree = new BST_Delete();
 
   tree.insert(8);
   tree.insert(3);

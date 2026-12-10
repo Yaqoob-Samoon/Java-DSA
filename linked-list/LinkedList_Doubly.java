@@ -1,5 +1,5 @@
 import java.util.*;
-public class LinkedListdoubly {
+public class LinkedList_Doubly {
     public static Node head;
     public static Node tail;
     public static int size;
@@ -71,7 +71,7 @@ public class LinkedListdoubly {
     }
 
     public static void main(String[] args) {
-        LinkedListdoubly dll = new LinkedListdoubly();
+        LinkedList_Doubly dll = new LinkedList_Doubly();
         dll.addFirst(3);
         dll.addFirst(2);
         dll.addFirst(1);

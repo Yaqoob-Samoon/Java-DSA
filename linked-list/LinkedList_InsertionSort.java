@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class insertion_ll {
+public class LinkedList_InsertionSort {
     class Node {
         int data;
         Node next;
@@ -62,7 +62,7 @@ public class insertion_ll {
     }
 
     public static void main(String[] args) {
-        insertion_ll ll = new insertion_ll();
+        LinkedList_InsertionSort ll = new LinkedList_InsertionSort();
         ll.addList(5);
         ll.addList(2);
         ll.addList(3);

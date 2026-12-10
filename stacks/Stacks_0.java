@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class stacks_0 {
+public class Stacks_0 {
     // stack is data structure in which data is stored ek ke ooper ek like sets of
     // plates are arranged
     // there are three operations of stacks
