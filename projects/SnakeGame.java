@@ -4,7 +4,7 @@ import javax.swing.*;
 import java.util.ArrayList;
 import java.util.Random;
 
-public class Snake extends JPanel implements KeyListener, ActionListener {
+public class SnakeGame extends JPanel implements KeyListener, ActionListener {
     
     private final int width = 500;
     private final int height = 500;
@@ -30,7 +30,7 @@ public class Snake extends JPanel implements KeyListener, ActionListener {
     private Image apple;
     private Image head;
     
-    public Snake() {
+    public SnakeGame() {
         initGame();
     }
     
@@ -195,10 +195,10 @@ public class Snake extends JPanel implements KeyListener, ActionListener {
     public void keyTyped(KeyEvent e) {}
     
     public static void main(String[] args) {
-        JFrame frame = new JFrame("Snake");
+        JFrame frame = new JFrame("SnakeGame");
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setResizable(false);
-        frame.add(new Snake());
+        frame.add(new SnakeGame());
         frame.pack();
         frame.setLocationRelativeTo(null);
         frame.setVisible(true);

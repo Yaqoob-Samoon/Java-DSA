@@ -1,7 +1,7 @@
 import java.util.LinkedList;
 import java.util.Queue;
 
-public class yaq1 {
+public class Queue_LinearSearch {
 
     public static int linearSearch(Queue<Integer> queue, int target) { 
         // Temporary queue to hold elements while searching

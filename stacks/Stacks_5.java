@@ -1,5 +1,5 @@
 import java.util.*;
-public class stacks_5 {
+public class Stacks_5 {
     public static void displayRec(Stack<Integer> st) {
         if (st.isEmpty()) {
             return;

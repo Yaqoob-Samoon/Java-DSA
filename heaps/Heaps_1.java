@@ -1,5 +1,5 @@
 import java.util.*;  ;
-public class heaps_1 {
+public class Heaps_1 {
      // interface Comparable: that will do comparision on the basis of variable
     // name and rank
     static class Student implements Comparable<Student>{

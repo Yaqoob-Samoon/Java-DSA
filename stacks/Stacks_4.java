@@ -1,6 +1,6 @@
 import java.util.Stack;
 
-public class stacks_4 {
+public class Stacks_4 {
     public static boolean isValid(String str) {
         Stack<Character> s = new Stack<>();
 

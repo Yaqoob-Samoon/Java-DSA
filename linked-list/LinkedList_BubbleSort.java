@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class yaq {
+public class LinkedList_BubbleSort {
     class Node {
         int data;
         Node next;
@@ -65,7 +65,7 @@ public class yaq {
     }
 
     public static void main(String[] args) {
-        yaq ll = new yaq();
+        LinkedList_BubbleSort ll = new LinkedList_BubbleSort();
         ll.addList(5);
         ll.addList(2);
         ll.addList(3);
