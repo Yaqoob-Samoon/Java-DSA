@@ -1,5 +1,5 @@
 import java.util.*;
-public class heaps_0 {
+public class Heaps_0 {
    
 
     public static void main(String[] args) {

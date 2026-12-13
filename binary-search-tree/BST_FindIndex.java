@@ -1,61 +1,54 @@
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
-class yaq5 {
-    // Class representing a tree node
+public class BST_FindIndex {
+
     class Node {
         int key;
         Node left, right;
 
         public Node(int item) {
             key = item;
-            left = right = null;
+            left = null;
+            right = null;
         }
     }
 
-    // Root of the BST
     Node root;
 
-    // Constructor
-    yaq5() {
+    BST_FindIndex() {
         root = null;
     }
 
-    // Method to insert a new key
     void insert(int key) {
         root = insertRec(root, key);
     }
 
-    // A recursive function to insert a new key in BST
     Node insertRec(Node root, int key) {
-        // If the tree is empty, return a new node
         if (root == null) {
             root = new Node(key);
             return root;
-        } // Otherwise, recur down the tree
-        
-        if (key < root.key)
+        }
+        if (key < root.key) {
             root.left = insertRec(root.left, key);
-        else if (key > root.key)
+        } else if (key > root.key) {
             root.right = insertRec(root.right, key);
-        // return the (unchanged) node pointer
+        }
         return root;
     }
 
-    // Method to search a key in the BST
     boolean search(int key) {
         return searchRec(root, key);
     }
 
-    // A recursive function to search a key in BST
     boolean searchRec(Node root, int key) {
-        // Base Cases: root is null or key is present at root
-        if (root == null || root.key == key)
+        if (root == null || root.key == key) {
             return root != null;
-        // Key is greater than root's key
-        if (root.key < key)
+        }
+
+        if (root.key < key) {
             return searchRec(root.right, key);
-        // Key is smaller than root's key
+        }
+
         return searchRec(root.left, key);
     }
 
@@ -75,22 +68,20 @@ class yaq5 {
         }
     }
 
-    // This method mainly calls inOrderRec()
-    void inOrder() {
-        inOrderRec(root);
+    void inorder() {
+        inorderRec(root);
     }
 
-    // A utility function to do in-order traversal of BST
-    void inOrderRec(Node root) {
+    void inorderRec(Node root) {
         if (root != null) {
-            inOrderRec(root.left);
-            System.out.print(root.key + " ");
-            inOrderRec(root.right);
+            inorderRec(root.left);
+            System.out.println(root.key);
+            inorderRec(root.right);
         }
     }
 
     public static void main(String[] args) {
-        yaq5 tree = new yaq5();
+        BST_FindIndex tree = new BST_FindIndex();
 
         // Insert values
         tree.insert(50);
@@ -103,7 +94,7 @@ class yaq5 {
 
         // Print in-order traversal
         System.out.println("In-order traversal:");
-        tree.inOrder();
+        tree.inorder();
 
         // Search for a value
         System.out.println("\n\nSearch for 40: " + tree.search(40));

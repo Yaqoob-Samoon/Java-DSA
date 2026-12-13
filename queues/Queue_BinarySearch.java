@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.ArrayList;
 import java.util.Collections;
 
-public class yaq2 {
+public class Queue_BinarySearch {
 
     public static void main(String[] args) {
         // Initialize the queue with sorted elements

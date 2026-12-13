@@ -1,6 +1,6 @@
 import java.util.Stack;
 
-public class stacks_3 {
+public class Stacks_3 {
     //Stock and Span problem one of the Most problem of DSA , Have Been Asked in each and every Big Comapnies
     public static void stockSpan(int stocks[] , int span[])  {
         Stack<Integer> s = new Stack<>();
