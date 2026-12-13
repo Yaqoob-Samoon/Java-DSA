@@ -1,6 +1,6 @@
 import java.util.Arrays;
 
-public class Sort {
+public class ExchangeSortDescending {
     public static void main(String[] args) {
         int[] arr = {78, 34, 1, 3, 90, 34, -1, -4, 6, 55, 20, -65};  
         System.out.println("Array elements after sorting:");  

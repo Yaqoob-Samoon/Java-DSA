@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class stacks_2 {
+public class Stacks_2 {
     // Question asked in amazon
     public static void pushAtBottom(Stack<Integer> s, int data) {
         if (s.isEmpty()) {

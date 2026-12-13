@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class QueueRaghav_1 {
+public class Queue_Traversal {
    
     public static void main(String[] args) {
        Queue<Integer> q = new LinkedList<>(); 

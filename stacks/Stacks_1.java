@@ -1,5 +1,5 @@
 import java.util.*;
-public class stacks_1 {
+public class Stacks_1 {
     // implentaion of stack using LinkedList
     static class Node {
         int data;
